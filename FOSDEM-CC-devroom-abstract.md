@@ -2,7 +2,7 @@
 
 Remote attestation is the means by which a computational workload can provide trust metrics about itself as well as the processing environment on which it executes.
 
-Evidence produced by an "attester" node is typically used by a relying party to ascertain the security posture of its peer, and therefore as a building block to establish trust between the parties involved in distributed computations that require a high level of security and privacy.
+Evidence produced by an "attester" node is typically used by a relying party to ascertain the security posture of its peer, and therefore as a building block to establish trust between the parties involved in distributed computations that require a high level of security and privacy, such as in Confidential Computing.
 
 However, an attestation is pointless if its trustworthiness can't be verified.
 
