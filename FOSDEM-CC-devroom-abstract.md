@@ -16,6 +16,14 @@ It provides pre-canned software packages addressing different attestation techno
 
 To reduce complexity and fragmentation, Veraison embraces standard interfaces as much as possible while at the same time providing enough flexibility to adapt to technology- and deployment-specific needs.
 
+Veraison is an OSS project adopted by the Confidential Computing Consortium in
+the Linux Foundation.
+
+[1] https://github.com/veraison
+
+
+---
+
 Veraison BoM:
 
 * Packages for manipulating attestation-related formats:
@@ -29,7 +37,4 @@ Veraison BoM:
 * A reference implementation of a complete service
 * Emulators of attesters, relying parties and supply chain actors
 
-Veraison is an OSS project adopted by the Confidential Computing Consortium in
-the Linux Foundation.
 
-[1] https://github.com/veraison
