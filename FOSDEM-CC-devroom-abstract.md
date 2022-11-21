@@ -8,7 +8,7 @@ However, an attestation is pointless if its trustworthiness can't be verified.
 
 Verification is, in fact, the central function the entire remote attestation architecture relies upon.
  
-An attestation verifier sits amid a complex network of trust relationships and processes - including device manufacturing, software life-cycle, and product certification -- and has to make sense of a vast and messy amount of information in order to give the relying party the simple answer it needs to instruct its authorisation policy.
+An attestation verifier sits amid a complex network of trust relationships and processes -- including device manufacturing, software life-cycle, and product certification -- and has to make sense of a vast and messy amount of information in order to give the relying party the simple answer it needs to instruct its authorisation policy.
 
 Veraison [1] is an OSS project that aims at sensibly reducing the complexity associated with the verification of attestation evidence.
 
