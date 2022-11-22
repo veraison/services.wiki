@@ -1,4 +1,4 @@
-# Project Veraison (VERificAtIon of atteStatON)
+# Project Veraison (VERificAtIon of atteStatiON)
 
 Remote attestation is the means by which a computational workload can provide trust metrics about itself as well as the processing environment on which it executes.
 
@@ -16,8 +16,7 @@ It provides pre-canned software packages addressing different attestation techno
 
 To reduce complexity and fragmentation, Veraison embraces standard interfaces as much as possible while at the same time providing enough flexibility to adapt to technology- and deployment-specific needs.
 
-Veraison is an OSS project adopted by the Confidential Computing Consortium in
-the Linux Foundation.
+Veraison is a project adopted by the Confidential Computing Consortium in the Linux Foundation.
 
 [1] https://github.com/veraison
 
