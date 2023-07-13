@@ -28,7 +28,7 @@ Based on the evidence format described in Appendix A7.2.3 of [Realm Management M
     2. Extract pRAK's hash algorithm identifier from the realm token
     3. Hash pRAK using said hash algorithm
     4. Extract nonce from the platform token
-    5. Check nonce is the same as the value computed in step 4.3
+    5. Check nonce is the same as the value computed in step 4.iii
 
 ### CCA RoT Lifecycle Check
 
