@@ -38,6 +38,6 @@ Based on the evidence format described in Appendix A7.2.3 of [Realm Management M
     1. Match personalisation value claim in the realm token against the corresponding reference value
     2. Match extensible measurements claim in the realm token against the corresponding reference value
 
-> NOTE: Steps 4.1 and 4.2 depend on the realm author's choice to use these optional features.
+> **NOTE:** Steps 4.1 and 4.2 depend on the realm author's choice to use these optional features.
 
 
