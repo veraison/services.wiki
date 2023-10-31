@@ -31,6 +31,6 @@ Processing is scheme specific, however there appears to be a common pattern: the
 
 The overall log processing should also yield a rolling hash of the entries which can be compared to the 'event log security' value from the attestation report.
 
-Scheme specific requirements (e.g the CCA security version parsed from EL entries) may yield the need to maintain related information per component alongside the compound measurement. The role here of the scheme verification is to extract the state of such values to be either considered by further appraisal policy or to be incorporated into the attestation results for Verifier client appraisal.
+Scheme specific requirements (e.g security version parsed from EL entries) may yield the need to maintain related information per component alongside the compound measurement. The role here of the scheme verification is to extract the state of such values to be either considered by further appraisal policy or to be incorporated into the attestation results for Verifier client appraisal.
 
 A feature like determining state at realm startup could extend the requirements on the cache design to keep intermediate values of EL processing.
